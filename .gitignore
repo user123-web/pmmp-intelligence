@@ -12,12 +12,7 @@ __pycache__/
 .env.local
 .env.production
 
-# PostgreSQL / local data
-*.db
-*.sqlite
-*.sqlite3
-
-# PMMP downloaded files
+# Local data PMMP
 data_pmmp/
 *.zip
 *.pdf
