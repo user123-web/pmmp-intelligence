@@ -1,0 +1,11 @@
+playwright
+beautifulsoup4
+lxml
+ollama
+pypdf
+python-docx
+openpyxl
+psycopg[binary]
+flask
+flask-cors
+pandas
